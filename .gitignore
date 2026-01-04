@@ -1,0 +1,12 @@
+.vscode/
+
+__pycache__/
+
+db.sqlite3
+
+scratchpad
+
+resources/props-run.json
+
+file_counter.py
+utils/create_mock_data.py
